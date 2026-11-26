@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DataNusa — Statistik Indonesia: penduduk, ekonomi, ketenagakerjaan, dan kesejahteraan dari sumber resmi BPS, Bank Indonesia, dan Bank Dunia.">
+<title>DataNusa — Statistik Indonesia</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◈</span>
+      <span class="brand-name">Data<span class="brand-accent">Nusa</span></span>
+      <span class="brand-sub">Statistik Indonesia</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
+    <nav class="mainnav" id="mainNav" aria-label="Navigasi utama">
+      <a href="#/" data-route="home">Beranda</a>
+      <a href="#/penduduk" data-route="penduduk">Penduduk</a>
+      <a href="#/ekonomi" data-route="ekonomi">Ekonomi</a>
+      <a href="#/kerja" data-route="kerja">Ketenagakerjaan</a>
+      <a href="#/sosial" data-route="sosial">Sosial</a>
+      <a href="#/provinsi" data-route="provinsi">Provinsi</a>
+      <a href="#/sumber" data-route="sumber">Sumber Data</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="sitefoot">
+  <div class="wrap foot-in">
+    <div>
+      <strong>DataNusa</strong> — situs statistik nasional Indonesia yang dibuat mandiri.
+      Semua angka berasal dari publikasi resmi dan dicantumkan sumber beserta tahunnya di setiap
+      grafik dan tabel. Data terakhir diperbarui November 2026.
+    </div>
+    <div class="foot-links">
+      <a href="#/sumber">Sumber &amp; metodologi</a>
+      <a href="#/provinsi">Data provinsi</a>
+      <a href="#/">Kembali ke beranda</a>
+    </div>
+  </div>
+  <div class="wrap foot-base">Dibangun untuk lomba “Make the best national statistics site” di make.fun. Bukan situs resmi BPS atau pemerintah.</div>
+</footer>
+</body>
+</html>
